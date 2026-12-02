@@ -4,7 +4,7 @@
 </p>
 UML Class Diagram
 <p align="left">
-  <img src="https://github.com/user-attachments/assets/da3c53fa-292b-421f-bc16-96719584909a" width="600" alt="UML Class diagram" />
+  <img src="https://github.com/user-attachments/assets/da3c53fa-292b-421f-bc16-96719584909a" width="700" alt="UML Class diagram" />
 </p>
 
 

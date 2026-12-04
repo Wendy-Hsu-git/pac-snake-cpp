@@ -1,0 +1,8 @@
+﻿  Ghost.cpp
+  main.cpp
+  Map.cpp
+C:\Users\user\Downloads\Pac-snake 112611040\Pac-snake 112611040\Pac-snake-Genmini-with-maze\src\Map.cpp(52,37): warning C4018: '<': signed/unsigned 不相符
+C:\Users\user\Downloads\Pac-snake 112611040\Pac-snake 112611040\Pac-snake-Genmini-with-maze\src\Map.cpp(109,23): warning C4018: '<': signed/unsigned 不相符
+  Snake.cpp
+  正在產生程式碼...
+  Pac-snake.vcxproj -> C:\Users\user\Downloads\Pac-snake 112611040\Pac-snake 112611040\Pac-snake-Genmini-with-maze\src\Debug\Pac-snake-with-maze-3Ghosts.exe
